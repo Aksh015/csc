@@ -2,9 +2,9 @@
   "version": "0.0.1",
   "configurations": [
     {
-      "name": "csc-v2",
+      "name": "csc-site",
       "runtimeExecutable": "pnpm",
-      "runtimeArgs": ["--dir", "v2", "dev", "--port", "3100"],
+      "runtimeArgs": ["dev", "--port", "3100"],
       "port": 3100
     }
   ]
